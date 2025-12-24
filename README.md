@@ -36,10 +36,11 @@ A small, privacy-first, client-side resume builder and previewer built with Tail
 Paste or add a screenshot of the app here. Example markdown you can replace with your image:
 
 ```markdown
-![ResumeCraft preview](preview.png)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/3b7210a1-4378-4fb6-9952-2a5ec63d5ea8" />
+
 ```
 
-(You can paste the image directly into this file on GitHub or add `preview.png` to the repo and keep the markdown above.)
+
 
 ---
 
