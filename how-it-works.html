@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works - Best Resume Builder</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-[#0f172a] dark:text-white antialiased">
+
+    <nav class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center relative z-10 border-b border-slate-200 dark:border-gray-800">
+        <div class="flex items-center gap-3">
+            <a href="index.html" class="bg-blue-600 w-8 h-8 rounded-lg flex items-center justify-center shadow-lg shadow-blue-500/30">
+                <i class="fas fa-layer-group text-white text-sm"></i>
+            </a>
+            <a href="index.html" class="font-bold text-lg tracking-tight">Best Resume Builder <span class="text-xs opacity-60 font-normal">(ResumeCraft)</span></a>
+        </div>
+        <div class="flex gap-4 items-center">
+            <a href="features.html" class="text-sm text-slate-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-white transition hidden md:block">Features</a>
+            <a href="#" class="text-sm text-blue-600 dark:text-white font-bold transition hidden md:block">How it works</a>
+            
+            <button onclick="toggleTheme()" class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition text-slate-600 dark:text-gray-400">
+                <i class="fas fa-moon hidden dark:block"></i>
+                <i class="fas fa-sun block dark:hidden text-orange-500"></i>
+            </button>
+
+            <a href="app.html" class="bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-5 py-2 rounded-full text-sm font-bold hover:opacity-90 transition shadow-lg">
+                Open Builder
+            </a>
+        </div>
+    </nav>
+
+    <section class="py-20 px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-6">The 4-Step Workflow</h1>
+                <p class="text-lg text-slate-600 dark:text-gray-400">From blank slate to application-ready PDF in minutes.</p>
+            </div>
+
+            <div class="space-y-12 relative">
+                
+                <div class="flex gap-6 relative step-connector z-10">
+                    <div class="w-16 h-16 bg-blue-100 dark:bg-blue-900/30 border-4 border-white dark:border-[#0f172a] rounded-full flex items-center justify-center font-bold text-2xl text-blue-600 dark:text-blue-400 shadow-lg flex-shrink-0">
+                        1
+                    </div>
+                    <div class="pt-3">
+                        <h3 class="text-2xl font-bold mb-3">Setup & Customization</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed mb-4">
+                            Open the builder. Choose your preferred interface (Dark/Light mode). Use the sidebar toggles to hide sections you don't need right now, like "Certifications" or "Awards," to keep your workspace clean.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6 relative step-connector z-10">
+                    <div class="w-16 h-16 bg-blue-100 dark:bg-blue-900/30 border-4 border-white dark:border-[#0f172a] rounded-full flex items-center justify-center font-bold text-2xl text-blue-600 dark:text-blue-400 shadow-lg flex-shrink-0">
+                        2
+                    </div>
+                    <div class="pt-3">
+                        <h3 class="text-2xl font-bold mb-3">Fill with Guided Content</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed mb-4">
+                            Navigate through the tabs (Header, Skills, Experience...). Replace our high-quality engineering placeholders with your own data. The editor saves automatically to your browser's local storage as you type.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6 relative step-connector z-10">
+                    <div class="w-16 h-16 bg-blue-100 dark:bg-blue-900/30 border-4 border-white dark:border-[#0f172a] rounded-full flex items-center justify-center font-bold text-2xl text-blue-600 dark:text-blue-400 shadow-lg flex-shrink-0">
+                        3
+                    </div>
+                    <div class="pt-3">
+                        <h3 class="text-2xl font-bold mb-3">Optimize via ATS Feedback</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed mb-4">
+                            Watch the meter in the sidebar. If it's red or yellow, read the feedback below it. Add missing keywords related to your tech stack and ensure you have included quantifiable metrics (e.g., "Improved efficiency by 20%") in your descriptions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6 relative step-connector z-10">
+                    <div class="w-16 h-16 bg-emerald-100 dark:bg-emerald-900/30 border-4 border-white dark:border-[#0f172a] rounded-full flex items-center justify-center font-bold text-2xl text-emerald-600 dark:text-emerald-400 shadow-lg flex-shrink-0">
+                        4
+                    </div>
+                    <div class="pt-3">
+                        <h3 class="text-2xl font-bold mb-3">Export & Apply</h3>
+                        <p class="text-slate-600 dark:text-gray-400 leading-relaxed mb-4">
+                            Once the meter is green, click the "Download PDF" button. The system generates a clean, professional A4 PDF tailored for applicant tracking systems. You are ready to apply.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="text-center mt-20">
+            <a href="app.html" class="group relative px-8 py-4 bg-blue-600 rounded-full font-bold text-white shadow-lg shadow-blue-600/30 hover:bg-blue-500 transition-all inline-flex items-center">
+                Start Step 1 Now
+                <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t border-slate-200 dark:border-gray-800 text-center text-slate-500 dark:text-gray-500 text-sm">
+        <p>&copy; 2025 Best Resume Builder (ResumeCraft).</p>
+        <p class="mt-2 text-xs">
+            <a href="developer.html" class="hover:text-blue-500 transition underline decoration-dotted">Meet the Developer</a>
+        </p>
+    </footer>
+
+    <script src="js/common.js"></script>
+
+</body>
+</html>
